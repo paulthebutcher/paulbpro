@@ -102,6 +102,11 @@ export default function(config) {
   config.addFilter('available',value=>Boolean(value && !value.includes('[gap') && (value!==readSite().site.resume || fs.existsSync('src/Paul-Butcher-Resume.pdf'))));
   config.addFilter('resolveHref',item=>item.type==='mailto'?`mailto:${readSite().site[item.hrefKey]}`:readSite().site[item.hrefKey]);
   config.addFilter('featured',items=>items.filter(item=>item.data.featured));
+  config.addFilter('homepageCases', (items, features) => features.map(feature => {
+    const item = items.find(item => item.data.slug === feature.slug && item.data.featured);
+    if (!item) throw new Error(`Homepage case is missing or unfeatured: ${feature.slug}`);
+    return {...item, homeTitle: feature.title || item.data.title, homeKind: feature.kind};
+  }));
   config.addFilter('json', value => JSON.stringify(value).replace(/</g, '\\u003c'));
   config.addShortcode('styles',()=>{const css=fs.readFileSync('dist/css/main.css','utf8');return Buffer.byteLength(css)<20000?`<style>${css}</style>`:'<link rel="preload" href="/css/main.css" as="style"><link rel="stylesheet" href="/css/main.css">';});
   config.addFilter('gapMarkup',value=>value.replace(/\[gap[^\]]*\]/g,'<mark class="content-gap">$&</mark>'));

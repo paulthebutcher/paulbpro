@@ -1,6 +1,6 @@
 {
   "heading": "Pick a time.\nTell me what you’re building.",
-  "intro": "I’m looking for my next design and research leadership role. The easiest way to reach me is a short call.",
+  "intro": "I’m exploring product leadership and design leadership roles. I’d be glad to compare notes on what you’re building.",
   "button": { "label": "Schedule time", "style": "filled", "icon": "outbound", "hrefKey": "scheduleUrl", "external": true },
   "links": [
     { "label": "hello@paulb.pro", "hrefKey": "email", "type": "mailto" },

@@ -2,7 +2,7 @@
   "tag": "lead",
   "headline": "Firm on who,\nloose on how.",
   "intro": [
-    "I keep one map of the team. Along with who owns what and who people turn to for help, it tracks where each person wants to grow, which is the part most org charts leave out. Staffing and funding asks come from that map, so people get growth they chose and the company gets a design group that helps set the plan."
+    "I’ve built and led design teams alongside product and engineering. I keep one map of who owns what, who people turn to for help, and where each person wants to grow. Assignments and staffing asks come from that map, so people get growth they chose and partners know what the team can take on."
   ],
   "levels": [
     {
@@ -33,7 +33,7 @@
       "image": "/img/lead/company.svg",
       "imageAlt": "An arrow leads into a shared map of products and designers, where two marks show gaps in design coverage.",
       "principles": [
-        { "headline": "The customer gets\na seat at the table.", "body": "Product brings the business case and engineering brings what’s feasible to build. Design brings what customers need, and I make sure that carries equal weight when we decide what to build." },
+        { "headline": "The customer gets\na seat at the table.", "body": "Customer needs, the business case, and what’s feasible to build all belong in the same decision. I bring research and usage data into those conversations so we can weigh the tradeoffs together." },
         { "headline": "Name the gaps\nout loud.", "body": "Some products won’t have a designer. I make the cost visible in customer and business terms, so staffing is a decision we make together instead of a quiet backlog." },
         { "headline": "Team shape is\na design decision.", "body": "Structure shapes retention and the quality of the work, so I design it with the leaders it serves." }
       ]
