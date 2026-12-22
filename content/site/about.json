@@ -2,11 +2,7 @@
   "headline": "Most of my job is getting everyone onto one shared picture.",
   "resumeButton": { "label": "Download my résumé", "icon": "download", "hrefKey": "resume" },
   "roles": [
-    { "eyebrow": "now", "items": [
-      { "role": "Growth design & analytics", "org": "Popfly" },
-      { "role": "Founder, product strategy & growth", "org": "Paul Butcher, LLC" }
-    ]},
-    { "eyebrow": "before", "items": [
+    { "eyebrow": "previously", "items": [
       { "role": "Director, experience strategy", "org": "Mastercard" },
       { "role": "Solutions architect, enterprise architecture", "org": "Zions Bancorporation" },
       { "role": "Senior digital strategist & UX architect", "org": "Valtech" },
